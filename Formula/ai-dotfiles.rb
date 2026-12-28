@@ -3,8 +3,8 @@ class AiDotfiles < Formula
 
   desc "Package manager for Claude Code configuration"
   homepage "https://github.com/pavel-gorlov/ai-dotfiles"
-  url "https://github.com/pavel-gorlov/ai-dotfiles/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "07c790dbd193d488f568b5cfb65579de0e0e439382877e3e951d169f66ab65b9"
+  url "https://github.com/pavel-gorlov/ai-dotfiles/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "11d8bb456996165e77147a6f376fb9dd066cd809ba159b6a16797451bcedd0b8"
   license "MIT"
 
   depends_on "python@3.14"
