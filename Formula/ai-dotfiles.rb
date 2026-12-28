@@ -7,6 +7,7 @@ class AiDotfiles < Formula
   sha256 "11d8bb456996165e77147a6f376fb9dd066cd809ba159b6a16797451bcedd0b8"
   license "MIT"
 
+  depends_on "libyaml"
   depends_on "python@3.14"
 
   resource "click" do
